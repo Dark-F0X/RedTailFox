@@ -153,8 +153,8 @@ graph TD
 
 ```bash
 # Клонируем
-git clone https://github.com/Dark-F0X/redtailfox-orchestrator
-cd redtailfox-orchestrator
+git clone https://github.com/Dark-F0X/RedTailFox
+cd RedTailFox
 
 # Ставим зависимости
 pip install -r requirements.txt

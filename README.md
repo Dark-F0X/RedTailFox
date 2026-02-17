@@ -153,7 +153,7 @@ graph TD
 
 ```bash
 # Клонируем
-git clone https://github.com/yourname/redtailfox-orchestrator
+git clone https://github.com/Dark-F0X/redtailfox-orchestrator
 cd redtailfox-orchestrator
 
 # Ставим зависимости
@@ -298,9 +298,7 @@ RedTailFox/
 ├── manager/          # Менеджер (распределение задач)
 ├── worker/           # Воркер (исполнение, heartbeat)
 ├── monitor/          # Монитор (автовосстановление)
-├── docs/             # Документация
-├── examples/         # Примеры использования
-├── .env.example      # Шаблон конфига
+├── .env      # Шаблон конфига
 └── README.md         # Этот файл
 ```
 
